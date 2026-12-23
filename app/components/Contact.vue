@@ -2,12 +2,12 @@
   <section id="contact" class="border-t border-slate-200/80 bg-[#fafaf9] py-20 sm:py-24">
     <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
       <div
-        class="overflow-hidden rounded-3xl border border-slate-200/90 bg-white shadow-xl shadow-slate-200/50"
+        class="w-full overflow-hidden rounded-3xl border border-slate-200/90 bg-white shadow-xl shadow-slate-200/50"
       >
-        <div class="grid lg:grid-cols-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
           <!-- Left: Exsar Brand Info Panel -->
           <div
-            class="flex flex-col justify-between bg-gradient-to-br from-exsar-blue-dark via-exsar-blue to-exsar-blue-light p-8 text-white sm:p-10 lg:col-span-5"
+            class="min-w-0 flex flex-col justify-between bg-gradient-to-br from-exsar-blue-dark via-exsar-blue to-exsar-blue-light p-5 text-white sm:p-10 lg:col-span-5"
           >
             <div>
               <div
@@ -61,11 +61,11 @@
                 >
                   <Mail class="h-5 w-5" />
                 </div>
-                <div class="min-w-0">
+                <div class="min-w-0 flex-1">
                   <p class="text-[11px] font-semibold uppercase tracking-wider text-blue-200">
                     Email Inquiries
                   </p>
-                  <p class="mt-0.5 truncate text-sm font-semibold text-white">
+                  <p class="mt-0.5 break-all text-sm font-semibold text-white">
                     {{ contactEmail }}
                   </p>
                 </div>
@@ -92,7 +92,7 @@
           </div>
 
           <!-- Right: Clean Interactive Quote Form -->
-          <div class="p-8 sm:p-10 lg:col-span-7">
+          <div class="min-w-0 p-5 sm:p-10 lg:col-span-7">
             <div v-if="submitted" class="flex h-full flex-col items-center justify-center py-12 text-center">
               <div
                 class="flex h-16 w-16 items-center justify-center rounded-full bg-exsar-blue-soft text-exsar-blue"
@@ -106,19 +106,19 @@
                 Thank you, <strong>{{ form.name }}</strong>. Your quote request for
                 <strong>{{ form.interest }}</strong> is ready to send to our team on WhatsApp.
               </p>
-              <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+              <div class="mt-7 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row sm:flex-wrap">
                 <a
                   :href="whatsappUrl"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="inline-flex items-center gap-2 rounded-full bg-exsar-blue px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-exsar-blue-dark"
+                  class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-exsar-blue px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-exsar-blue-dark sm:w-auto"
                 >
                   <MessageCircle class="h-4 w-4 text-exsar-green" />
                   Open WhatsApp Again
                 </a>
                 <button
                   type="button"
-                  class="rounded-full border border-slate-300 bg-white px-6 py-2.5 text-sm font-semibold text-slate-800 transition-colors hover:border-exsar-blue hover:text-exsar-blue"
+                  class="w-full rounded-full border border-slate-300 bg-white px-6 py-2.5 text-sm font-semibold text-slate-800 transition-colors hover:border-exsar-blue hover:text-exsar-blue sm:w-auto"
                   @click="resetForm"
                 >
                   Send Another Inquiry
@@ -210,11 +210,11 @@
 
               <button
                 type="submit"
-                class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-exsar-blue px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-exsar-blue-dark"
+                class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-exsar-blue px-5 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-exsar-blue-dark"
               >
-                <MessageCircle class="h-4 w-4 text-exsar-green" />
-                Send Quote Request via WhatsApp
-                <ArrowRight class="h-4 w-4" />
+                <MessageCircle class="h-4 w-4 shrink-0 text-exsar-green" />
+                <span>Send Quote via WhatsApp</span>
+                <ArrowRight class="h-4 w-4 shrink-0" />
               </button>
             </form>
           </div>

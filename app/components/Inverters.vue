@@ -15,12 +15,12 @@
           </p>
         </div>
 
-        <div class="inline-flex rounded-full border border-slate-200 bg-slate-50 p-1 self-start">
+        <div class="grid w-full grid-cols-3 rounded-full border border-slate-200 bg-slate-50 p-1 sm:inline-flex sm:w-auto">
           <button
             v-for="tab in tabs"
             :key="tab.id"
             type="button"
-            class="rounded-full px-4 py-1.5 text-sm font-semibold transition-all"
+            class="rounded-full px-3 py-1.5 text-xs font-semibold transition-all sm:px-4 sm:text-sm"
             :class="
               activeTab === tab.id
                 ? 'bg-exsar-blue text-white shadow-xs'
@@ -33,18 +33,18 @@
         </div>
       </div>
 
-      <div class="mt-12 grid items-stretch gap-8 lg:grid-cols-12">
-        <div class="lg:col-span-5">
+      <div class="mt-10 grid grid-cols-1 items-stretch gap-8 sm:mt-12 lg:grid-cols-12">
+        <div class="min-w-0 lg:col-span-5">
           <div
-            class="relative flex h-full min-h-[360px] flex-col overflow-hidden rounded-3xl border border-slate-200 bg-slate-50 p-2 shadow-xs"
+            class="relative flex h-full min-h-[260px] flex-col overflow-hidden rounded-3xl border border-slate-200 bg-slate-50 p-2 shadow-xs lg:min-h-[360px]"
           >
             <img
               src="/images/inverter-system.jpg"
               alt="Wall-mounted modern solar hybrid inverter and battery storage system"
-              class="h-full w-full flex-1 rounded-2xl object-cover"
+              class="aspect-[4/3] h-full w-full flex-1 rounded-2xl object-cover lg:aspect-auto"
             />
             <div
-              class="mt-2 flex items-center justify-between rounded-2xl bg-exsar-blue px-4 py-3 text-white"
+              class="mt-2 flex items-center justify-between gap-3 rounded-2xl bg-exsar-blue px-4 py-3 text-white"
             >
               <div>
                 <p class="text-[11px] font-semibold uppercase tracking-wider text-blue-200">
@@ -57,7 +57,7 @@
           </div>
         </div>
 
-        <div class="flex flex-col justify-between gap-5 lg:col-span-7">
+        <div class="min-w-0 flex flex-col justify-between gap-5 lg:col-span-7">
           <div
             v-for="brand in visibleBrands"
             :key="brand.id"

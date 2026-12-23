@@ -1,8 +1,8 @@
 <template>
   <section class="relative overflow-hidden pt-12 pb-16 sm:pt-16 sm:pb-24">
     <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-      <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
-        <div class="lg:col-span-6">
+      <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-10">
+        <div class="min-w-0 lg:col-span-6">
           <div
             class="mb-6 inline-flex items-center gap-2 rounded-full border border-exsar-blue/20 bg-exsar-blue-soft px-3.5 py-1.5 text-xs font-semibold text-exsar-blue"
           >
@@ -23,39 +23,39 @@
             <strong class="font-semibold text-slate-800">Microtech</strong> inverters.
           </p>
 
-          <div class="mt-8 flex flex-wrap items-center gap-3.5">
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
             <a
               href="#contact"
-              class="inline-flex items-center gap-2 rounded-full bg-exsar-blue px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-exsar-blue-dark"
+              class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-exsar-blue px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-exsar-blue-dark sm:w-auto"
             >
               Request Free Site Survey
               <ArrowRight class="h-4 w-4" />
             </a>
             <a
               href="#estimator"
-              class="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-slate-800 transition-colors hover:border-slate-400 hover:bg-slate-50"
+              class="inline-flex w-full items-center justify-center gap-2 rounded-full border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-slate-800 transition-colors hover:border-slate-400 hover:bg-slate-50 sm:w-auto"
             >
               Calculate System Size
             </a>
           </div>
 
-          <div class="mt-10 grid grid-cols-3 gap-6 border-t border-slate-200 pt-7">
+          <div class="mt-10 grid grid-cols-3 gap-3 border-t border-slate-200 pt-7 sm:gap-6">
             <div>
-              <p class="font-heading text-2xl font-bold text-slate-900">25 Yrs</p>
-              <p class="mt-0.5 text-xs font-medium text-slate-500">Panel Performance Warranty</p>
+              <p class="font-heading text-xl font-bold text-slate-900 sm:text-2xl">25 Yrs</p>
+              <p class="mt-0.5 text-[11px] font-medium text-slate-500 sm:text-xs">Panel Performance Warranty</p>
             </div>
             <div>
-              <p class="font-heading text-2xl font-bold text-slate-900">99.2%</p>
-              <p class="mt-0.5 text-xs font-medium text-slate-500">MPPT Conversion Efficiency</p>
+              <p class="font-heading text-xl font-bold text-slate-900 sm:text-2xl">99.2%</p>
+              <p class="mt-0.5 text-[11px] font-medium text-slate-500 sm:text-xs">MPPT Conversion Efficiency</p>
             </div>
             <div>
-              <p class="font-heading text-2xl font-bold text-slate-900">48 Hrs</p>
-              <p class="mt-0.5 text-xs font-medium text-slate-500">Rapid Installation Turnaround</p>
+              <p class="font-heading text-xl font-bold text-slate-900 sm:text-2xl">48 Hrs</p>
+              <p class="mt-0.5 text-[11px] font-medium text-slate-500 sm:text-xs">Rapid Installation Turnaround</p>
             </div>
           </div>
         </div>
 
-        <div class="lg:col-span-6">
+        <div class="min-w-0 lg:col-span-6">
           <div class="relative">
             <div
               class="overflow-hidden rounded-3xl border border-slate-200/80 bg-white p-2 shadow-xl shadow-slate-200/60"

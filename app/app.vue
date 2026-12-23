@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen bg-[#fafaf9] text-slate-900">
+  <div class="min-h-screen overflow-x-hidden bg-[#fafaf9] text-slate-900">
     <NuxtRouteAnnouncer />
     <Navbar />
     <main>

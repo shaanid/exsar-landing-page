@@ -2,10 +2,10 @@
   <section id="estimator" class="border-t border-slate-200/80 bg-white py-20 sm:py-24">
     <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
       <div
-        class="overflow-hidden rounded-3xl border border-exsar-blue/20 bg-gradient-to-br from-exsar-blue-dark via-exsar-blue to-exsar-blue-light p-8 text-white shadow-xl sm:p-12"
+        class="overflow-hidden rounded-3xl border border-exsar-blue/20 bg-gradient-to-br from-exsar-blue-dark via-exsar-blue to-exsar-blue-light p-6 text-white shadow-xl sm:p-10 lg:p-12"
       >
-        <div class="grid gap-10 lg:grid-cols-12 lg:items-center">
-          <div class="lg:col-span-6">
+        <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
+          <div class="min-w-0 lg:col-span-6">
             <span
               class="inline-flex items-center rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-white ring-1 ring-white/25"
             >
@@ -24,12 +24,12 @@
                 <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
                   Property Type
                 </label>
-                <div class="mt-2.5 grid grid-cols-3 gap-2.5">
+                <div class="mt-2.5 grid grid-cols-3 gap-2 sm:gap-2.5">
                   <button
                     v-for="p in propertyTypes"
                     :key="p.id"
                     type="button"
-                    class="rounded-xl border px-3 py-2.5 text-sm font-semibold transition-all"
+                    class="rounded-xl border px-2 py-2.5 text-xs font-semibold transition-all sm:px-3 sm:text-sm"
                     :class="
                       property === p.id
                         ? 'border-exsar-green bg-white/15 text-white'
@@ -68,7 +68,7 @@
             </div>
           </div>
 
-          <div class="lg:col-span-6">
+          <div class="min-w-0 lg:col-span-6">
             <div class="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm sm:p-8">
               <p class="text-xs font-semibold uppercase tracking-wider text-exsar-green">
                 Recommended Exsar Configuration
@@ -81,21 +81,21 @@
               </div>
 
               <div class="mt-6 space-y-3 border-t border-white/10 pt-5 text-sm">
-                <div class="flex items-center justify-between">
+                <div class="flex items-center justify-between gap-4">
                   <span class="text-slate-400">Solar Panels</span>
-                  <span class="font-semibold text-white">{{ recommendation.panels }}</span>
+                  <span class="text-right font-semibold text-white">{{ recommendation.panels }}</span>
                 </div>
-                <div class="flex items-center justify-between">
+                <div class="flex items-center justify-between gap-4">
                   <span class="text-slate-400">Recommended Inverter</span>
-                  <span class="font-semibold text-white">{{ recommendation.inverter }}</span>
+                  <span class="text-right font-semibold text-white">{{ recommendation.inverter }}</span>
                 </div>
-                <div class="flex items-center justify-between">
+                <div class="flex items-center justify-between gap-4">
                   <span class="text-slate-400">Estimated Roof Area</span>
-                  <span class="font-semibold text-white">{{ recommendation.roofArea }} sq. ft.</span>
+                  <span class="text-right font-semibold text-white">{{ recommendation.roofArea }} sq. ft.</span>
                 </div>
-                <div class="flex items-center justify-between">
+                <div class="flex items-center justify-between gap-4">
                   <span class="text-slate-400">Est. Annual Savings</span>
-                  <span class="font-semibold text-exsar-green">
+                  <span class="text-right font-semibold text-exsar-green">
                     ₹{{ recommendation.annualSavings.toLocaleString('en-IN') }} / yr
                   </span>
                 </div>

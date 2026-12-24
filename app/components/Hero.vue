@@ -24,19 +24,19 @@
           </p>
 
           <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
-            <a
-              href="#contact"
+            <NuxtLink
+              to="/contact"
               class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-exsar-blue px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-exsar-blue-dark sm:w-auto"
             >
               Request Free Site Survey
               <ArrowRight class="h-4 w-4" />
-            </a>
-            <a
-              href="#estimator"
+            </NuxtLink>
+            <NuxtLink
+              to="/estimator"
               class="inline-flex w-full items-center justify-center gap-2 rounded-full border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-slate-800 transition-colors hover:border-slate-400 hover:bg-slate-50 sm:w-auto"
             >
               Calculate System Size
-            </a>
+            </NuxtLink>
           </div>
 
           <div class="mt-10 grid grid-cols-3 gap-3 border-t border-slate-200 pt-7 sm:gap-6">
@@ -97,8 +97,8 @@
           Certified Brands We Supply &amp; Install
         </p>
         <div class="grid gap-4 sm:grid-cols-3">
-          <a
-            href="#inverters"
+          <NuxtLink
+            to="/inverters"
             class="group flex items-center gap-4 rounded-2xl border border-slate-200/90 bg-white p-5 shadow-xs transition-all hover:border-exsar-blue/40 hover:shadow-md"
           >
             <div
@@ -110,10 +110,10 @@
               <p class="font-heading text-base font-bold text-slate-900">Sayok</p>
               <p class="text-xs font-medium text-slate-500">Hybrid &amp; Solar Inverters</p>
             </div>
-          </a>
+          </NuxtLink>
 
-          <a
-            href="#inverters"
+          <NuxtLink
+            to="/inverters"
             class="group flex items-center gap-4 rounded-2xl border border-slate-200/90 bg-white p-5 shadow-xs transition-all hover:border-exsar-blue/40 hover:shadow-md"
           >
             <div
@@ -125,10 +125,10 @@
               <p class="font-heading text-base font-bold text-slate-900">Microtech</p>
               <p class="text-xs font-medium text-slate-500">Home UPS &amp; Solar PCUs</p>
             </div>
-          </a>
+          </NuxtLink>
 
-          <a
-            href="#panels"
+          <NuxtLink
+            to="/panels"
             class="group flex items-center gap-4 rounded-2xl border border-slate-200/90 bg-white p-5 shadow-xs transition-all hover:border-exsar-blue/40 hover:shadow-md"
           >
             <div
@@ -140,7 +140,7 @@
               <p class="font-heading text-base font-bold text-slate-900">Adani Solar</p>
               <p class="text-xs font-medium text-slate-500">Mono PERC &amp; TOPCon Panels</p>
             </div>
-          </a>
+          </NuxtLink>
         </div>
       </div>
     </div>

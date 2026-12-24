@@ -99,14 +99,14 @@
               <span class="text-xs font-medium text-slate-500">
                 Ideal for: <strong class="text-slate-800">{{ brand.idealFor }}</strong>
               </span>
-              <a
-                :href="`#contact`"
+              <NuxtLink
+                to="/contact"
                 class="inline-flex items-center gap-1.5 text-sm font-semibold text-exsar-blue hover:text-exsar-blue-dark"
                 @click="$emit('selectBrand', brand.name)"
               >
                 Inquire {{ brand.shortName }}
                 <ArrowRight class="h-4 w-4" />
-              </a>
+              </NuxtLink>
             </div>
           </div>
         </div>

@@ -293,6 +293,7 @@ watch(
       form.interest = 'Complete Solar System (Adani + Inverter)'
     }
   },
+  { immediate: true },
 )
 
 watch(
@@ -302,6 +303,7 @@ watch(
       form.notes = `Estimated requirement: ${val}`
     }
   },
+  { immediate: true },
 )
 
 function handleSubmit() {

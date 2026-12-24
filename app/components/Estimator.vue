@@ -101,14 +101,14 @@
                 </div>
               </div>
 
-              <a
-                href="#contact"
+              <NuxtLink
+                to="/contact"
                 class="mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-exsar-blue transition-colors hover:bg-exsar-blue-soft"
                 @click="$emit('applyEstimate', recommendation.summary)"
               >
                 Get Exact Quote for {{ recommendation.kw }} kW Setup
                 <ArrowRight class="h-4 w-4" />
-              </a>
+              </NuxtLink>
             </div>
           </div>
         </div>
